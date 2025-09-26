@@ -1,0 +1,222 @@
+@media (max-width:768px) {
+
+    .container {
+        width: 100%;
+        /* margin: auto; */
+        /* background-color: red; */
+    }
+
+    nav .menu {
+
+        display: none;
+    }
+
+    nav .login {
+
+        display: none;
+    }
+
+    nav .mobile {
+
+        display: block;
+        /* background-color: rebeccapurple; */
+    }
+
+    #hero_baner .add_text {
+        width: 100%;
+        height: 100px;
+        background: none;
+        position: absolute;
+        margin: -60% 0%;
+        /* margin-top: -30%;
+    margin-right: 100%; */
+        padding: 25px;
+        text-align: center;
+    }
+
+    #hero_baner .add_text h5 {
+        font-family: var(--font-family);
+        font-weight: 500;
+        font-size: 10px;
+        letter-spacing: 0.19em;
+        color: #333;
+        margin-top: 30px;
+        /* margin: 0px; */
+    }
+
+    #hero_baner .add_text h3 {
+        font-family: var(--font-family);
+        font-weight: 600;
+        font-size: 32px;
+        line-height: 125%;
+        color: #333;
+        /* margin-top: 20px; */
+        margin: 0px;
+    }
+
+    #hero_baner .add_text p {
+        font-family: var(--font-family);
+        font-weight: 400;
+        font-size: 10px;
+        line-height: 133%;
+        color: #000000;
+        /* margin-top: 10px; */
+        margin: 0px;
+    }
+
+    #hero_baner .add_text a {
+        font-family: var(--font-family);
+        font-weight: 700;
+        font-size: 16px;
+        text-transform: uppercase;
+        color: #333;
+        margin: 0px;
+        display: inline-block;
+        background: none;
+    }
+
+    #hero_baner .add_text a:hover {
+        background-color: transparent;
+        color: #b88e2f;
+        outline: none;
+    }
+
+    #range .row .card {
+        margin: 10px 0px;
+        width: 100%;
+    }
+
+    #range h5 {
+        font-family: var(--font-family);
+        font-weight: 600;
+        font-size: 28px;
+        color: #333;
+        text-align: center;
+        margin-top: 40px;
+    }
+
+    #range p {
+        font-family: var(--font-family);
+        font-weight: 400;
+        font-size: 18px;
+        text-align: center;
+        color: #666;
+    }
+
+
+
+
+    #products .row .product_card {
+        width: 100%;
+        margin: 32px;
+    }
+
+    #Inspirations .row .content {
+
+        width: 100%;
+        margin: 20px;
+    }
+
+    #Inspirations .row .content .cir_parent {
+
+        display: none;
+    }
+
+
+
+
+
+
+
+
+
+    #furniro .row {
+        width: 100%;
+
+
+    }
+
+    #furniro .row .fshare {
+        width: 100%;
+
+        margin: 0;
+    }
+
+    #furniro .row .fshare2 {
+        width: 100%;
+
+
+        margin: 0;
+    }
+
+    #furniro .row .fshare3 img {
+
+        width: 100%;
+        margin: 0;
+    }
+
+    #furniro .row .fshare3 {
+        width: 100%;
+        margin: 0;
+        /* margin-top: 0; */
+
+    }
+
+    #furniro .row .fshare2 img {
+        width: 100%;
+        margin-top: 0;
+
+    }
+
+
+
+    #footer .container p {
+        text-align: center;
+        margin-top: 20px;
+    }
+
+    #footer .row {
+
+        width: 100%;
+        margin: 0px;
+    }
+
+    #footer .row .contentF {
+
+        width: 50%;
+        /* margin: 10px; */
+        text-align: center;
+       margin: 20px 0px;
+    }
+
+
+    #footer .row .contentF div input {
+
+        border: none;
+        margin-bottom: 10px;
+        border-bottom: 1px solid black;
+
+
+
+    }
+
+    #footer .row .contentF div span {
+        border: none;
+
+
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+}
